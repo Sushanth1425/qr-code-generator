@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+html, body{
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: blue;
+}
+
+button{
+  background-color: blueviolet;
+  border-radius: 5px;
+  color: white;
+  padding: 10px 30px;
+  margin: 10px;
+}
+button:hover{
+  cursor: pointer;
+  background-color: blue;
+}
+button:active{
+  background-color: purple;
+}
+button:disabled{
+  background-color: cadetblue;
+  cursor: not-allowed;
+}
+input{
+  border: solid 2px blue;
+  padding: 8px;
+  width: 450px;
+  border-radius: 5px;
+  margin: 10px;
+}
+img{
+  padding: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
